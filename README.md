@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I'm Srinivas Gowrineni 👋
 
-<!--
-**Srinivas-Gowrineni/Srinivas-Gowrineni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I'm an aspiring Data Analyst interested in
+data analysis, business intelligence, and
+turning raw data into meaningful insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+- Python
+- Pandas
+- NumPy
+- Power BI
+- Data Cleaning
+- Data Visualization
+- SQL (Learning)
+
+## Projects
+
+### 1. Indian Retail Sales Analysis
+- Analyzed retail sales data using Python.
+- Evaluated revenue, profit, and sales performance.
+- Identified category-wise business insights.
+
+### 2. Netflix Content Analysis
+- Working on a Power BI dashboard.
+- Exploring content distribution and trends.
+- Practicing data transformation and visualization.
+
+## Currently Learning
+
+- Advanced SQL
+- Power BI
+- Data Visualization
+- Business Intelligence
+
+## Career Objective
+
+Seeking an entry-level Data Analyst opportunity
+where I can apply my analytical skills and
+contribute to data-driven decision-making.
+
+## Connect With Me
+
+- Email: gowrinenisrinivas@gmail.com
